@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
 
     # Opcional: Asocia el job a un entorno con reglas de aprobación
-    environment: prod 
+    #environment: prod 
 
     steps:
       # 1. Descargar el código del repositorio
